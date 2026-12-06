@@ -202,6 +202,24 @@
       white-space: nowrap;
     }
     .hero h1 span { color: #ef78a2; }
+
+    .hero-event-logo {
+      display: block;
+      width: min(100%, 650px);
+      height: auto;
+      max-height: 250px;
+      object-fit: contain;
+      object-position: left center;
+      margin: 24px 0 20px;
+      filter: drop-shadow(0 12px 28px rgba(0,0,0,.18));
+    }
+    @media (max-width: 760px) {
+      .hero-event-logo {
+        width: min(100%, 520px);
+        max-height: 190px;
+        margin: 20px 0 16px;
+      }
+    }
     .hero-subtitle {
       max-width: 640px; margin: 0 0 15px;
       font: 600 clamp(18px, 2.2vw, 25px)/1.3 "Space Grotesk", sans-serif;
@@ -658,8 +676,10 @@
       <div class="hero-layout">
         <div class="hero-content">
           <div class="hero-kicker">IEEE RAS Kerala Chapter presents</div>
-          <h1>AKRASC <span>4.0</span></h1>
-          <p class="hero-subtitle">All Kerala Robotics and Automation Society Conclave</p>
+          <img
+            class="hero-event-logo"
+            src="assets/akrasc-logo-transparent.webp"
+            alt="AKRASC 4.0 — All Kerala Robotics and Automation Society Conclave">
           <p class="hero-copy">
             A statewide gathering of curious minds, robotics enthusiasts,
             innovators and technical communities — coming together to connect,

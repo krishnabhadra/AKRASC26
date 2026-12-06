@@ -51,6 +51,41 @@
     .btn:hover,.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(237,57,120,.2)}
     .menu-toggle{display:none;background:#fff;border:1px solid #eadfe6;color:#382431;border-radius:4px;padding:8px 11px;font-size:19px;cursor:pointer}
 
+
+    .brand-dual{min-width:0;display:flex;align-items:center;gap:17px;max-width:500px}
+    .brand-dual img{display:block;object-fit:contain}
+    .brand-ras{width:235px;height:58px;object-position:left center}
+    .brand-divider{height:40px;width:1px;background:#e8d9e2;flex:0 0 1px}
+    .brand-gsac{width:104px;height:65px;object-position:center}
+    .hero-event-logo{width:min(100%,560px);height:auto;max-height:220px;object-fit:contain;margin:26px auto 22px;filter:drop-shadow(0 10px 24px rgba(56,36,49,.06))}
+    .page-hero .lead{margin-top:0}
+    .section-alt{background:#fcf8fa}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feature-card{padding:25px;border:1px solid #eee1e8;border-radius:6px;background:#fff}
+    .feature-card .number{font:500 11px 'DM Mono',monospace;letter-spacing:.12em;color:#bd2b67}
+    .feature-card h3{font:600 18px 'Space Grotesk',sans-serif;margin:12px 0 8px;color:#382431}
+    .feature-card p{font-size:13px;line-height:1.8;color:#756975;margin:0}
+    .domain-card p{font-size:12px}
+    .audience-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+    .audience-item{padding:17px 18px;border-left:3px solid #d92d70;background:#fff;border-top:1px solid #f0e5eb;border-right:1px solid #f0e5eb;border-bottom:1px solid #f0e5eb;color:#5e4c59;font-size:13px}
+    .note-panel{padding:22px 24px;border:1px solid #eadfe6;border-radius:6px;background:#fff8fb;color:#715f6c;font-size:13px}
+    .note-panel strong{color:#4b3544}
+    .programme-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .programme-step{padding:22px;border:1px solid #eadfe6;border-radius:6px;background:#fff}
+    .programme-step h3{font:600 16px 'Space Grotesk',sans-serif;margin:8px 0;color:#382431}
+    .programme-step p{font-size:12px;color:#756975;margin:0}
+    .source-note{font-size:11px;color:#8b7c87;margin-top:18px}
+    @media(max-width:900px){.brand-ras{width:195px}.brand-gsac{width:90px}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){
+      .brand-dual{gap:9px;max-width:calc(100% - 60px)}
+      .brand-ras{width:145px;height:45px}
+      .brand-divider{height:30px}
+      .brand-gsac{width:65px;height:48px}
+      .hero-event-logo{width:min(100%,440px);max-height:170px;margin:20px auto}
+      .feature-grid,.programme-steps{grid-template-columns:1fr}
+      .audience-list{grid-template-columns:1fr}
+    }
+
     /* Centered GSIRE hero */
     .page-hero{position:relative;overflow:hidden;min-height:590px;padding:160px 0 88px;background:linear-gradient(180deg,#fff 0%,#fffafd 100%)!important;text-align:center;display:flex;align-items:center}
     .page-hero:before{content:'';position:absolute;width:520px;height:520px;left:50%;top:5%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(237,57,120,.09),rgba(237,57,120,0) 68%);pointer-events:none}
@@ -133,69 +168,32 @@
 </head>
 <body>
   <header class="site-header">
-  <div class="container nav">
-
-    <a class="brand" href="../" aria-label="AKRASC homepage"
-       style="display:flex; align-items:center; flex-shrink:0; overflow:visible;">
-
-      <span class="brand-logo-wrap"
-            style="display:block; width:350px; height:110px; overflow:hidden; flex-shrink:0;">
-
-        <img
-          src="../assets/RAS main logo.png"
-          alt="IEEE RAS Kerala Chapter logo"
-          style="
-            display:block;
-            width:700px;
-            height:110px;
-            max-width:none;
-            object-fit:contain;
-            object-position:left center;
-            transform:translateX(-65px);
-          ">
-      </span>
-    </a>
-
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="../">Home</a>
-      <a href="../#about">About</a>
-      <a href="../#highlights">Highlights</a>
-      <a class="active" href="./" aria-current="page">GSIRE 2.0</a>
-      <a href="../#venue">Meet the College</a>
-    </nav>
-
-    <a class="nav-cta" href="#about-gsire">Explore GSIRE ↗</a>
-
-    <button class="menu-toggle"
-            type="button"
-            aria-label="Open navigation"
-            aria-expanded="false">☰</button>
-
-  </div>
-</header>
-
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="../">Home</a>
-      <a href="../#about">About</a>
-      <a href="../#highlights">Highlights</a>
-      <a class="active" href="./" aria-current="page">GSIRE 2.0</a>
-      <a href="../#venue">Meet the College</a>
-    </nav>
-
-    <a class="nav-cta" href="#about-gsire">Explore GSIRE ↗</a>
-    <button class="menu-toggle" type="button"
-      aria-label="Open navigation" aria-expanded="false">☰</button>
-  </div>
-</header>
+    <div class="container nav">
+      <a class="brand brand-dual" href="../" aria-label="AKRASC and IEEE RAS Kerala Chapter homepage">
+        <img class="brand-ras" src="../assets/RAS main logo.png" alt="IEEE Robotics and Automation Society Kerala Chapter">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <img class="brand-gsac" src="../assets/gsac-kerala.webp" alt="Graduate Students Activities Committee, IEEE Kerala Section">
+      </a>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../#about">About</a>
+        <a href="../#highlights">Highlights</a>
+        <a class="active" href="./" aria-current="page">GSIRE 2.0</a>
+        <a href="../#venue">Meet the College</a>
+      </nav>
+      <a class="nav-cta" href="#about-gsire">Explore GSIRE ↗</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
   <main>
     <section class="page-hero">
       <div class="container">
         <div class="hero-content">
-          <div class="hero-kicker">IEEE RAS Kerala Chapter presents · 12 December 2026</div>
-          <h1>GSIRE <span>2.0</span></h1>
+          
+          <img class="hero-event-logo" src="../assets/gsire-logo.webp" >
           <p class="lead">RAS Graduate Student Innovation &amp; Research Expo</p>
-          <p class="copy">Where research inspires innovation. A platform celebrating graduate student research, emerging technical ideas and new possibilities in Robotics and Automation.</p>
+          <p class="copy">A research-focused gathering designed to bring emerging ideas, technical inquiry and the next generation of robotics researchers into conversation. GSIRE creates space to share perspectives, explore applications and connect academic work with the wider Robotics and Automation community.</p>
           <div class="event-meta">
             <span><i class="meta-dot"></i>12 December 2026</span>
             <span><i class="meta-dot"></i>John Cox Memorial CSI Institute of Technology</span>
@@ -233,14 +231,14 @@
           <div class="eyebrow">01 / About GSIRE</div>
           <div class="section-head">
             <h2>Where research inspires <span class="accent">innovation.</span></h2>
-            <p>GSIRE 2.0 is the RAS Graduate Student Innovation &amp; Research Expo — a dedicated platform to spotlight graduate student research, technical ideas and emerging possibilities in Robotics and Automation.</p>
+            <p>GSIRE 2.0 — the RAS Graduate Student Innovation &amp; Research Expo — is a platform centred on postgraduate research, emerging technical work and knowledge exchange in Robotics and Automation. It aims to make research visible, encourage constructive technical discussion and connect students with a wider community of researchers and practitioners.</p>
           </div>
-          <p class="muted">The expo aims to encourage research exchange, academic interaction and collaboration among people exploring the frontiers of intelligent systems and automation.</p>
-          <p class="muted">GSIRE 2.0 takes place on 12 December 2026, ahead of the AKRASC 4.0 conclave on 13 December.</p>
+          <p class="muted">The event is intended to support an environment where research questions can be discussed, methods and results can be examined, and promising directions can be explored across disciplines. It brings together the curiosity of graduate researchers and the practical challenges addressed by the robotics and automation ecosystem.</p>
+          <p class="muted">GSIRE 2.0 is scheduled for 12 December 2026, preceding AKRASC 4.0 on 13 December. Together, the two days create a broader opportunity for research conversations and community engagement.</p>
         </div>
         <div class="about-poster-wrap">
           <div class="poster-frame">
-            <img src="../assets/event-poster.png">
+            <img src="../assets/event-poster.png" alt="GSIRE 2.0 official event poster">
           </div>
           <span class="poster-caption">GSIRE 2.0 · Official event poster</span>
         </div>
@@ -252,7 +250,7 @@
         <div class="section-head">
           <div class="eyebrow">02 / Research landscape</div>
           <h2>Ideas across <span class="accent">frontiers.</span></h2>
-          <p>Illustrative areas connected to the wider Robotics and Automation landscape. These are not confirmed presentation tracks or submission categories.</p>
+          <p>Robotics and Automation span a wide range of interconnected disciplines. The areas below reflect established themes in the IEEE RAS field of interest and are presented as a research landscape, not as confirmed submission tracks.</p>
         </div>
         <div class="research-grid">
           <article class="research-card"><span>01 / FIELD</span><h3>Robotics</h3></article>
@@ -267,12 +265,64 @@
       </div>
     </section>
 
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">03 / Research in focus</div>
+          <h2>From intelligent machines to <span class="accent">real-world impact.</span></h2>
+          <p>Research in robotics and automation combines perception, computation, mechanical design and control to create systems that interact with people and the world.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="number">01 / PERCEPTION</span><h3>Robot Vision &amp; Sensing</h3><p>Computer vision, sensor fusion and scene understanding help robotic systems interpret their surroundings and respond to changing conditions.</p></article>
+          <article class="feature-card"><span class="number">02 / INTELLIGENCE</span><h3>Robot Learning &amp; AI</h3><p>Learning-based methods, planning and decision-making support adaptive behaviour, autonomy and intelligent interaction.</p></article>
+          <article class="feature-card"><span class="number">03 / MOBILITY</span><h3>Autonomous &amp; Mobile Robotics</h3><p>Navigation, motion planning and control enable robots to operate across indoor, outdoor, aerial and challenging environments.</p></article>
+          <article class="feature-card"><span class="number">04 / INTERACTION</span><h3>Human–Robot Collaboration</h3><p>Human-centred robotics considers safe, intuitive and effective ways for people and robotic systems to work together.</p></article>
+          <article class="feature-card"><span class="number">05 / APPLICATION</span><h3>Industrial &amp; Medical Robotics</h3><p>Robotic technologies support precision, repeatability and assistance in manufacturing, healthcare and other specialised settings.</p></article>
+          <article class="feature-card"><span class="number">06 / EMERGING</span><h3>Soft, Bio-inspired &amp; Assistive Systems</h3><p>New mechanisms and bio-inspired approaches expand how robots can move, manipulate objects and assist people.</p></article>
+        </div>
+        <p class="source-note">Research themes are informed by the IEEE Robotics and Automation Society’s stated field of interest and technical committee areas.</p>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">03 / Event information</div>
+          <div class="eyebrow">04 / Who the expo is for</div>
+          <h2>A meeting point for the <span class="accent">research community.</span></h2>
+          <p>GSIRE is designed around the exchange of ideas between people who study, develop, apply and support robotics and automation technologies.</p>
+        </div>
+        <div class="audience-list">
+          <div class="audience-item">Postgraduate and graduate students working on research or technical projects</div>
+          <div class="audience-item">Research scholars and early-career researchers</div>
+          <div class="audience-item">Faculty members, academic mentors and research supervisors</div>
+          <div class="audience-item">Engineers and practitioners in robotics, automation and allied fields</div>
+          <div class="audience-item">Innovation teams exploring prototypes and emerging applications</div>
+          <div class="audience-item">IEEE members and students interested in research-led technology</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">05 / Why participate</div>
+          <h2>Research grows through <span class="accent">exchange.</span></h2>
+          <p>A focused research gathering can create value beyond an individual presentation — through questions, feedback, new perspectives and connections.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="number">01</span><h3>Share your work</h3><p>Communicate research problems, approaches, prototypes and insights to an audience interested in robotics and automation.</p></article>
+          <article class="feature-card"><span class="number">02</span><h3>Learn across disciplines</h3><p>Explore how ideas from AI, electronics, mechanical systems, control and computing intersect in real research challenges.</p></article>
+          <article class="feature-card"><span class="number">03</span><h3>Build connections</h3><p>Meet peers, academic contributors and members of the wider technical community to continue conversations beyond the event.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">06 / Event information</div>
           <h2>Plan your <span class="accent">visit.</span></h2>
-          <p>Essential event details. Additional programme information will be published here once officially confirmed.</p>
+          <p>Plan your visit using the confirmed event date and venue details below. Session timings, speaker names and other programme particulars will be published after official confirmation.</p>
         </div>
         <div class="info-strip">
           <div><small>Event</small><strong>GSIRE 2.0</strong></div>
@@ -294,6 +344,22 @@
           <h3>Schedule, speakers &amp; research presenters</h3>
           <p>Official programme details, speaker announcements and presenter information will be added here when confirmed by the organising team. Please check back for updates.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">07 / The research experience</div>
+          <h2>A space for <span class="accent">ideas and dialogue.</span></h2>
+          <p>The exact session format will be announced by the organising team. The following describes the kinds of engagement that make a research expo valuable, not a confirmed event schedule.</p>
+        </div>
+        <div class="programme-steps">
+          <article class="programme-step"><span class="eyebrow">DISCOVER</span><h3>Explore emerging work</h3><p>Get introduced to research questions, technical approaches and developing ideas across robotics and automation.</p></article>
+          <article class="programme-step"><span class="eyebrow">DISCUSS</span><h3>Exchange perspectives</h3><p>Engage with research concepts, ask questions and consider alternative approaches and applications.</p></article>
+          <article class="programme-step"><span class="eyebrow">CONNECT</span><h3>Continue the conversation</h3><p>Build connections with fellow students, researchers, mentors and the wider IEEE RAS community.</p></article>
+        </div>
+        <div class="note-panel" style="margin-top:20px"><strong>Programme announcement:</strong> The organising team has not yet provided a confirmed session timetable, speaker list, registration process or research-submission instructions for this page. These details will be added here when officially released.</div>
       </div>
     </section>
 
@@ -329,7 +395,7 @@
 
                     <span class="footer-logo-wrap">
                         <img
-                            src="../assets/IEEE RAS.png"
+                            src="../assets/ras-kerala-chapter.webp"
                             alt="IEEE RAS Kerala Chapter Logo">
                     </span>
 
@@ -430,11 +496,11 @@
 
                 <h4>EXPLORE</h4>
 
-                <a href="./">Home</a>
-                <a href="#about">About AKRASC</a>
-                <a href="#highlights">Highlights</a>
-                <a href="gsire/">GSIRE 2.0</a>
-                <a href="#venue">Meet the College</a>
+                <a href="../">AKRASC Home</a>
+                <a href="../#about">About AKRASC</a>
+                <a href="../#highlights">Highlights</a>
+                <a href="./">GSIRE 2.0</a>
+                <a href="../#venue">Meet the College</a>
 
             </div>
 
@@ -727,6 +793,189 @@
             }
         }
 
+
+    /* Final responsive pass: phones, small phones and tablets */
+    @media (max-width: 900px) {
+      .container { width: min(100% - 36px, 720px); }
+      .nav { gap: 12px; }
+      .brand-dual { max-width: 390px; }
+      .brand-ras { width: 190px; }
+      .brand-gsac { width: 86px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 11px; }
+      .nav-cta { padding: 10px 12px; font-size: 10px; }
+      .about-layout { grid-template-columns: 1fr .85fr; gap: 32px; }
+      .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 76px; }
+      .container { width: calc(100% - 32px); }
+      .site-header { min-height: 68px; }
+      .nav {
+        min-height: 68px;
+        width: calc(100% - 28px);
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .brand-dual {
+        gap: 8px;
+        width: auto;
+        max-width: calc(100% - 54px);
+        min-width: 0;
+        flex: 0 1 auto;
+      }
+      .brand-ras { width: clamp(112px, 35vw, 150px); height: 42px; }
+      .brand-divider { height: 28px; }
+      .brand-gsac { width: clamp(52px, 17vw, 68px); height: 43px; }
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 40px;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        line-height: 1;
+        z-index: 61;
+      }
+      .nav-cta { display: none !important; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 10px 22px 18px;
+        background: rgba(255,255,255,.99);
+        border-bottom: 1px solid #eadfe6;
+        box-shadow: 0 14px 28px rgba(56,36,49,.10);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+      .nav-links.open { display: flex !important; }
+      .nav-links a {
+        display: block;
+        padding: 13px 2px;
+        font-size: 14px;
+        border-bottom: 1px solid #f1e8ed;
+      }
+      .nav-links a:last-child { border-bottom: 0; }
+      .nav-links a.active:after { display: none; }
+      .page-hero {
+        min-height: 0;
+        padding: 118px 0 58px;
+      }
+      .hero-kicker {
+        display: flex;
+        align-items: center;
+        font-size: 9px;
+        line-height: 1.7;
+        letter-spacing: .09em;
+      }
+      .hero-kicker:before { flex: 0 0 18px; margin-right: 8px; }
+      .hero-event-logo {
+        width: min(100%, 420px);
+        max-height: 155px;
+        margin: 22px auto 17px;
+      }
+      .page-hero .lead {
+        font-size: clamp(18px, 5vw, 23px);
+        line-height: 1.3;
+      }
+      .page-hero .copy { font-size: 14px; line-height: 1.75; }
+      .event-meta {
+        flex-direction: column;
+        align-items: center;
+        gap: 9px;
+        margin: 20px 0 23px;
+        font-size: 11px;
+      }
+      .event-meta span { text-align: center; }
+      .hero-actions { gap: 9px; }
+      .hero-actions .btn { width: 100%; max-width: 290px; }
+      .countdown-wrap { padding: 0 0 8px; }
+      .countdown-panel {
+        grid-template-columns: 1fr;
+        padding: 22px 12px;
+        gap: 17px;
+        text-align: center;
+      }
+      .countdown {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: clamp(4px, 2vw, 9px);
+        width: 100%;
+      }
+      .time-unit {
+        width: min(100%, 68px);
+        height: auto;
+        aspect-ratio: 1;
+        justify-self: center;
+      }
+      .time-unit strong { font-size: clamp(17px, 5vw, 22px); }
+      .time-unit span { font-size: 7px; }
+      .section { padding: 58px 0; }
+      .section-head { margin-bottom: 27px; }
+      .section-head h2 { font-size: clamp(27px, 8vw, 36px); }
+      .section-head p { font-size: 14px; }
+      .about-layout, .venue-layout { grid-template-columns: 1fr; gap: 25px; }
+      .about-copy, .about-copy .section-head { text-align: center; }
+      .about-copy .section-head p { margin: 0 auto; }
+      .about-poster-wrap { max-width: min(100%, 370px); }
+      .poster-frame { padding: 7px; }
+      .poster-frame img { max-height: 500px; }
+      .research-grid, .feature-grid, .programme-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .research-card { min-height: 118px; padding: 16px 13px; }
+      .research-card h3 { font-size: 14px; }
+      .feature-card { padding: 17px 14px; }
+      .feature-card h3 { font-size: 15px; }
+      .feature-card p { font-size: 12px; }
+      .audience-list { grid-template-columns: 1fr; gap: 9px; }
+      .audience-item { padding: 14px; }
+      .info-strip { grid-template-columns: 1fr; }
+      .info-strip > div { padding: 16px; border-right: 0; border-bottom: 1px solid #eadfe6; }
+      .info-strip > div:last-child { border-bottom: 0; }
+      .venue-image { min-height: 210px; max-height: 280px; }
+      .venue-details { padding: 21px 18px; }
+      .venue-details h3 { font-size: 21px; }
+      .promo { grid-template-columns: 1fr; padding: 24px 19px; gap: 18px; }
+      .promo .btn { justify-self: start; }
+      .note-panel { padding: 17px; }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 15px; }
+      .footer-brand { grid-column: 1 / -1; }
+      .footer-brand .brand { flex-wrap: wrap; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+
+    @media (max-width: 390px) {
+      .brand-ras { width: 108px; }
+      .brand-gsac { width: 49px; }
+      .brand-dual { gap: 6px; }
+      .hero-kicker { font-size: 8px; letter-spacing: .065em; }
+      .research-grid, .feature-grid, .programme-steps { grid-template-columns: 1fr; }
+      .countdown-panel { padding-left: 9px; padding-right: 9px; }
+      .time-unit { max-width: 60px; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-brand { grid-column: auto; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *:before, *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
     </style>
 
 </footer>
@@ -747,6 +996,37 @@
     });
 </script>
 
+
+
+<script>
+  (() => {
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("#primary-navigation");
+    if (!toggle || !nav) return;
+
+    const closeMenu = () => {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
+      toggle.textContent = "☰";
+    };
+
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      toggle.textContent = isOpen ? "×" : "☰";
+    });
+
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeMenu();
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 700) closeMenu();
+    });
+  })();
+</script>
 
   <script src="../script.js"></script>
 </body>
